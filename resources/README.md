@@ -197,6 +197,7 @@ Shipping and watching agents in production. Non-deterministic systems demand tra
 
 ### Blogs & Newsletters
 
+- [AI Weekly](https://aiweekly.co/) — Three-times-weekly intelligence on what AI experts and organizations are reading and sharing across models, agents, research, funding, and policy.
 - [Anthropic Engineering](https://www.anthropic.com/engineering) — Consistently the highest-signal source on agent and context engineering.
 - [Simon Willison's Weblog](https://simonwillison.net/) — Indispensable, near-daily LLM-engineering commentary and experiments.
 - [Lilian Weng's Blog](https://lilianweng.github.io/) — Deep, durable surveys ("LLM-Powered Autonomous Agents" is canonical).
